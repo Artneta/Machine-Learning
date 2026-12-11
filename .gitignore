@@ -1,0 +1,31 @@
+# 1. Mengabaikan folder Virtual Environment
+venv/
+.venv/
+env/
+
+# 2. Mengabaikan file cache & sistem Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 3. Mengabaikan checkpoint Jupyter Notebook
+.ipynb_checkpoints/
+
+# 4. Mengabaikan isi folder dataset & model berukuran besar
+data/
+models/
+*.csv
+*.parquet
+*.pkl
+*.h5
+*.pt
+
+# 5. Mengabaikan file API Key / rahasia
+.env
+
+# 6. Mengabaikan file bawaan sistem operasi (Windows / Mac)
+.DS_Store
+Thumbs.db
+
+.vscode/
+noted.txt/
