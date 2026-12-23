@@ -18,7 +18,7 @@ jumlah = 4
 
 # Operasi Matematika dalam f-string
 total = f"Total: Rp {harga * jumlah:,}"
-
+print(total)
 # Method call dalam f-String
 nama = "John Doe"
 salam = f"Halo {nama.upper()}!"
